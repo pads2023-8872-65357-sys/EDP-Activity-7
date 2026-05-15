@@ -87,7 +87,6 @@ namespace bookrent.Forms
             var card = BuildContentCard();
             centerPanel.Controls.Add(card);
 
-            // 🔥 Perfect centering
             centerPanel.Resize += (s, e) =>
             {
                 card.Left = (centerPanel.ClientSize.Width - card.Width) / 2;
